@@ -1,0 +1,3850 @@
+fileFormatVersion: 2
+guid: a7e8d6ce90d5e4b54beb827e5d430f1f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3000144150893969362
+    second: Top-Down Ivory Foam Wake_0
+  - first:
+      213: 1054706032194900856
+    second: Top-Down Ivory Foam Wake_1
+  - first:
+      213: 2798844121309104311
+    second: Top-Down Ivory Foam Wake_2
+  - first:
+      213: -1004536264820288420
+    second: Top-Down Ivory Foam Wake_3
+  - first:
+      213: -446026789708039573
+    second: Top-Down Ivory Foam Wake_4
+  - first:
+      213: 8691278167458893365
+    second: Top-Down Ivory Foam Wake_5
+  - first:
+      213: -2093827982700474866
+    second: Top-Down Ivory Foam Wake_6
+  - first:
+      213: -1761015401277187815
+    second: Top-Down Ivory Foam Wake_7
+  - first:
+      213: -2141074073569159513
+    second: Top-Down Ivory Foam Wake_8
+  - first:
+      213: -6322532731374236956
+    second: Top-Down Ivory Foam Wake_9
+  - first:
+      213: 8484557491142593226
+    second: Top-Down Ivory Foam Wake_10
+  - first:
+      213: 6363279294199367844
+    second: Top-Down Ivory Foam Wake_11
+  - first:
+      213: 6954609911049619553
+    second: Top-Down Ivory Foam Wake_12
+  - first:
+      213: 5198430548268101870
+    second: Top-Down Ivory Foam Wake_13
+  - first:
+      213: 1660993677874515492
+    second: Top-Down Ivory Foam Wake_14
+  - first:
+      213: -1389508376759897578
+    second: Top-Down Ivory Foam Wake_15
+  - first:
+      213: 6432537622806882820
+    second: Top-Down Ivory Foam Wake_16
+  - first:
+      213: -887954017736685453
+    second: Top-Down Ivory Foam Wake_17
+  - first:
+      213: 955490723029743460
+    second: Top-Down Ivory Foam Wake_18
+  - first:
+      213: 1324057233691088204
+    second: Top-Down Ivory Foam Wake_19
+  - first:
+      213: -5220922572864260192
+    second: Top-Down Ivory Foam Wake_20
+  - first:
+      213: 9205382118808987088
+    second: Top-Down Ivory Foam Wake_21
+  - first:
+      213: -4789246027470312405
+    second: Top-Down Ivory Foam Wake_22
+  - first:
+      213: -4366274575610244026
+    second: Top-Down Ivory Foam Wake_23
+  - first:
+      213: 5359084676694483131
+    second: Top-Down Ivory Foam Wake_24
+  - first:
+      213: -5439049292296446392
+    second: Top-Down Ivory Foam Wake_25
+  - first:
+      213: -2177651849946155628
+    second: Top-Down Ivory Foam Wake_26
+  - first:
+      213: 7699658291325097216
+    second: Top-Down Ivory Foam Wake_27
+  - first:
+      213: 5259204760989757585
+    second: Top-Down Ivory Foam Wake_28
+  - first:
+      213: -7351089791787882843
+    second: Top-Down Ivory Foam Wake_29
+  - first:
+      213: -6739305841670072152
+    second: Top-Down Ivory Foam Wake_30
+  - first:
+      213: 2657839527819619426
+    second: Top-Down Ivory Foam Wake_31
+  - first:
+      213: 8262924919144319828
+    second: Top-Down Ivory Foam Wake_32
+  - first:
+      213: -834001421659505931
+    second: Top-Down Ivory Foam Wake_33
+  - first:
+      213: -4142747760533398609
+    second: Top-Down Ivory Foam Wake_34
+  - first:
+      213: 5023409887510443319
+    second: Top-Down Ivory Foam Wake_35
+  - first:
+      213: 8753908692046718154
+    second: Top-Down Ivory Foam Wake_36
+  - first:
+      213: 5804912360166101290
+    second: Top-Down Ivory Foam Wake_37
+  - first:
+      213: -207852593634100079
+    second: Top-Down Ivory Foam Wake_38
+  - first:
+      213: -4491917714461399827
+    second: Top-Down Ivory Foam Wake_39
+  - first:
+      213: -3747308760661237463
+    second: Top-Down Ivory Foam Wake_40
+  - first:
+      213: 3317643872320377823
+    second: Top-Down Ivory Foam Wake_41
+  - first:
+      213: 7435682298469289247
+    second: Top-Down Ivory Foam Wake_42
+  - first:
+      213: -2845612177798634356
+    second: Top-Down Ivory Foam Wake_43
+  - first:
+      213: 3034243691164997322
+    second: Top-Down Ivory Foam Wake_44
+  - first:
+      213: 958742881349050441
+    second: Top-Down Ivory Foam Wake_45
+  - first:
+      213: -3131074251878058498
+    second: Top-Down Ivory Foam Wake_46
+  - first:
+      213: 1435707115612699104
+    second: Top-Down Ivory Foam Wake_47
+  - first:
+      213: 6278650594540666671
+    second: Top-Down Ivory Foam Wake_48
+  - first:
+      213: 2261446927699056057
+    second: Top-Down Ivory Foam Wake_49
+  - first:
+      213: -7859640248941354660
+    second: Top-Down Ivory Foam Wake_50
+  - first:
+      213: 4605757275331971286
+    second: Top-Down Ivory Foam Wake_51
+  - first:
+      213: -2496579837907391302
+    second: Top-Down Ivory Foam Wake_52
+  - first:
+      213: 4810146064760699949
+    second: Top-Down Ivory Foam Wake_53
+  - first:
+      213: 5930604741477940414
+    second: Top-Down Ivory Foam Wake_54
+  - first:
+      213: -3651158077923383154
+    second: Top-Down Ivory Foam Wake_55
+  - first:
+      213: 7818662458767435179
+    second: Top-Down Ivory Foam Wake_56
+  - first:
+      213: 7447420166303481928
+    second: Top-Down Ivory Foam Wake_57
+  - first:
+      213: -2036826617279064224
+    second: Top-Down Ivory Foam Wake_58
+  - first:
+      213: -5098383722359113561
+    second: Top-Down Ivory Foam Wake_59
+  - first:
+      213: 8595931625518625493
+    second: Top-Down Ivory Foam Wake_60
+  - first:
+      213: 903827964684244480
+    second: Top-Down Ivory Foam Wake_61
+  - first:
+      213: -8240040508287601006
+    second: Top-Down Ivory Foam Wake_62
+  - first:
+      213: -5752066288649797986
+    second: Top-Down Ivory Foam Wake_63
+  - first:
+      213: -1957089365038809652
+    second: Top-Down Ivory Foam Wake_64
+  - first:
+      213: 4932657121694084371
+    second: Top-Down Ivory Foam Wake_65
+  - first:
+      213: -3512684924776036803
+    second: Top-Down Ivory Foam Wake_66
+  - first:
+      213: -5120514805539228606
+    second: Top-Down Ivory Foam Wake_67
+  - first:
+      213: -8983047594269169628
+    second: Top-Down Ivory Foam Wake_68
+  - first:
+      213: -1807495113740392875
+    second: Top-Down Ivory Foam Wake_69
+  - first:
+      213: -1842609591485025150
+    second: Top-Down Ivory Foam Wake_70
+  - first:
+      213: -3147128919091491877
+    second: Top-Down Ivory Foam Wake_71
+  - first:
+      213: 7801439752140715022
+    second: Top-Down Ivory Foam Wake_72
+  - first:
+      213: 2442990438075304335
+    second: Top-Down Ivory Foam Wake_73
+  - first:
+      213: -2003381751648083767
+    second: Top-Down Ivory Foam Wake_74
+  - first:
+      213: 6610378894241874422
+    second: Top-Down Ivory Foam Wake_75
+  - first:
+      213: -6186314292985387121
+    second: Top-Down Ivory Foam Wake_76
+  - first:
+      213: 7510392396553617424
+    second: Top-Down Ivory Foam Wake_77
+  - first:
+      213: 1666271193156297861
+    second: Top-Down Ivory Foam Wake_78
+  - first:
+      213: 8681151594098094225
+    second: Top-Down Ivory Foam Wake_79
+  - first:
+      213: -6063628428929096151
+    second: Top-Down Ivory Foam Wake_80
+  - first:
+      213: 2575628435216169408
+    second: Top-Down Ivory Foam Wake_81
+  - first:
+      213: 5529567553013153138
+    second: Top-Down Ivory Foam Wake_82
+  - first:
+      213: -8325494482430583919
+    second: Top-Down Ivory Foam Wake_83
+  - first:
+      213: -2270144941381918029
+    second: Top-Down Ivory Foam Wake_84
+  - first:
+      213: 5304233252242440931
+    second: Top-Down Ivory Foam Wake_85
+  - first:
+      213: 8797923520192529514
+    second: Top-Down Ivory Foam Wake_86
+  - first:
+      213: -2962775122088111078
+    second: Top-Down Ivory Foam Wake_87
+  - first:
+      213: 8669257377418870289
+    second: Top-Down Ivory Foam Wake_88
+  - first:
+      213: -1555581059724235345
+    second: Top-Down Ivory Foam Wake_89
+  - first:
+      213: -5707882759409134090
+    second: Top-Down Ivory Foam Wake_90
+  - first:
+      213: -7312505095791376663
+    second: Top-Down Ivory Foam Wake_91
+  - first:
+      213: 5674921684401958866
+    second: Top-Down Ivory Foam Wake_92
+  - first:
+      213: -106819473503924927
+    second: Top-Down Ivory Foam Wake_93
+  - first:
+      213: 5882211729388008921
+    second: Top-Down Ivory Foam Wake_94
+  - first:
+      213: 2694364800945680415
+    second: Top-Down Ivory Foam Wake_95
+  - first:
+      213: -7006525730693408843
+    second: Top-Down Ivory Foam Wake_96
+  - first:
+      213: 6283422455872841928
+    second: Top-Down Ivory Foam Wake_97
+  - first:
+      213: 4003035089908707579
+    second: Top-Down Ivory Foam Wake_98
+  - first:
+      213: 4828993676171744451
+    second: Top-Down Ivory Foam Wake_99
+  - first:
+      213: -3771695593043336107
+    second: Top-Down Ivory Foam Wake_100
+  - first:
+      213: 523226753432796262
+    second: Top-Down Ivory Foam Wake_101
+  - first:
+      213: -5154880117120924628
+    second: Top-Down Ivory Foam Wake_102
+  - first:
+      213: -576170227341525448
+    second: Top-Down Ivory Foam Wake_103
+  - first:
+      213: 4133134100451276283
+    second: Top-Down Ivory Foam Wake_104
+  - first:
+      213: 7528018374455019595
+    second: Top-Down Ivory Foam Wake_105
+  - first:
+      213: -8524305141476337360
+    second: Top-Down Ivory Foam Wake_106
+  - first:
+      213: -6347346092004839331
+    second: Top-Down Ivory Foam Wake_107
+  - first:
+      213: 3752537921205991790
+    second: Top-Down Ivory Foam Wake_108
+  - first:
+      213: -5232122326573094230
+    second: Top-Down Ivory Foam Wake_109
+  - first:
+      213: -8221979723389701237
+    second: Top-Down Ivory Foam Wake_110
+  - first:
+      213: -1381011106664052743
+    second: Top-Down Ivory Foam Wake_111
+  - first:
+      213: -2703475428004855880
+    second: Top-Down Ivory Foam Wake_112
+  - first:
+      213: -2816424591060277592
+    second: Top-Down Ivory Foam Wake_113
+  - first:
+      213: -1413191106316462666
+    second: Top-Down Ivory Foam Wake_114
+  - first:
+      213: 223607050021476808
+    second: Top-Down Ivory Foam Wake_115
+  - first:
+      213: 6797732955954555485
+    second: Top-Down Ivory Foam Wake_116
+  - first:
+      213: 5693738723137002817
+    second: Top-Down Ivory Foam Wake_117
+  - first:
+      213: 6792554343218682890
+    second: Top-Down Ivory Foam Wake_118
+  - first:
+      213: 4165094057857687715
+    second: Top-Down Ivory Foam Wake_119
+  - first:
+      213: -693408941628799556
+    second: Top-Down Ivory Foam Wake_120
+  - first:
+      213: -1468999083966653322
+    second: Top-Down Ivory Foam Wake_121
+  - first:
+      213: -6193300334616445305
+    second: Top-Down Ivory Foam Wake_122
+  - first:
+      213: 8073962572256056391
+    second: Top-Down Ivory Foam Wake_123
+  - first:
+      213: 2561346901202801238
+    second: Top-Down Ivory Foam Wake_124
+  - first:
+      213: -3575317417531253035
+    second: Top-Down Ivory Foam Wake_125
+  - first:
+      213: 5444096331448368518
+    second: Top-Down Ivory Foam Wake_126
+  - first:
+      213: 1663235523974393338
+    second: Top-Down Ivory Foam Wake_127
+  - first:
+      213: 7702145161181666838
+    second: Top-Down Ivory Foam Wake_128
+  - first:
+      213: -2762867602756468607
+    second: Top-Down Ivory Foam Wake_129
+  - first:
+      213: -552986391540877390
+    second: Top-Down Ivory Foam Wake_130
+  - first:
+      213: -1564997130631785565
+    second: Top-Down Ivory Foam Wake_131
+  - first:
+      213: -7111724893754757823
+    second: Top-Down Ivory Foam Wake_132
+  - first:
+      213: -9033083577591453578
+    second: Top-Down Ivory Foam Wake_133
+  - first:
+      213: -2916476357335750941
+    second: Top-Down Ivory Foam Wake_134
+  - first:
+      213: 3630822375098155377
+    second: Top-Down Ivory Foam Wake_135
+  - first:
+      213: 5193743575103811538
+    second: Top-Down Ivory Foam Wake_136
+  - first:
+      213: 4943391160103253723
+    second: Top-Down Ivory Foam Wake_137
+  - first:
+      213: -1390659647557272084
+    second: Top-Down Ivory Foam Wake_138
+  - first:
+      213: 8031878517625734279
+    second: Top-Down Ivory Foam Wake_139
+  - first:
+      213: -1370689418813933951
+    second: Top-Down Ivory Foam Wake_140
+  - first:
+      213: 8018250174508950359
+    second: Top-Down Ivory Foam Wake_141
+  - first:
+      213: -8822387620574796679
+    second: Top-Down Ivory Foam Wake_142
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 789
+        width: 100
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e20cffa4ac85d56d0800000000000000
+      internalID: -3000144150893969362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_1
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 763
+        width: 102
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87350775c8113ae00800000000000000
+      internalID: 1054706032194900856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_2
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 771
+        width: 38
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b8c15046ed77d620800000000000000
+      internalID: 2798844121309104311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_3
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 862
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c549363e69b2f02f0800000000000000
+      internalID: -1004536264820288420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_4
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 788
+        width: 21
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6af4277ff46fc9f0800000000000000
+      internalID: -446026789708039573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_5
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 757
+        width: 62
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53ece77e17f9d9870800000000000000
+      internalID: 8691278167458893365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_6
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 795
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0e8d561b8a31f2e0800000000000000
+      internalID: -2093827982700474866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_7
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 761
+        width: 90
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91991e2a2dd9f87e0800000000000000
+      internalID: -1761015401277187815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_8
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 807
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a69c1759706942e0800000000000000
+      internalID: -2141074073569159513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_9
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 761
+        width: 37
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ea88a1aaf9d148a0800000000000000
+      internalID: -6322532731374236956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_10
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 759
+        width: 41
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aca0fe7c5143fb570800000000000000
+      internalID: 8484557491142593226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_11
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 781
+        width: 68
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a80a51ddc8ee4850800000000000000
+      internalID: 6363279294199367844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_12
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 761
+        width: 73
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1680683fddcb38060800000000000000
+      internalID: 6954609911049619553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_13
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 717
+        width: 142
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee03f0b8a09842840800000000000000
+      internalID: 5198430548268101870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_14
+      rect:
+        serializedVersion: 2
+        x: 1290
+        y: 813
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42e41ef13f80d0710800000000000000
+      internalID: 1660993677874515492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_15
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 813
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 612fbc64e7977bce0800000000000000
+      internalID: -1389508376759897578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_16
+      rect:
+        serializedVersion: 2
+        x: 1548
+        y: 701
+        width: 98
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40a6dbb03e6f44950800000000000000
+      internalID: 6432537622806882820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_17
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 779
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3788ce3868a5da3f0800000000000000
+      internalID: -887954017736685453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_18
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 789
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4677e5c00c5924d00800000000000000
+      internalID: 955490723029743460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_19
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 797
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c459174f90fff5210800000000000000
+      internalID: 1324057233691088204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_20
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 771
+        width: 32
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a77b94e49e8b87b0800000000000000
+      internalID: -5220922572864260192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_21
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 773
+        width: 19
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d5a75dc34610cf70800000000000000
+      internalID: 9205382118808987088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_22
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 787
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2c6eaecc1e298db0800000000000000
+      internalID: -4789246027470312405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_23
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 729
+        width: 57
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6449ee03860e763c0800000000000000
+      internalID: -4366274575610244026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_24
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 745
+        width: 46
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb02d9bae1b4f5a40800000000000000
+      internalID: 5359084676694483131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_25
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 781
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84e94d86c7d9484b0800000000000000
+      internalID: -5439049292296446392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_26
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 788
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 495bc7f1e2d67c1e0800000000000000
+      internalID: -2177651849946155628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_27
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 739
+        width: 38
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 005d252eb6eaada60800000000000000
+      internalID: 7699658291325097216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_28
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 773
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19076db9dd27cf840800000000000000
+      internalID: 5259204760989757585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_29
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 764
+        width: 35
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a6ab7838ceabf990800000000000000
+      internalID: -7351089791787882843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_30
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 772
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a85a8a1b0d2972a0800000000000000
+      internalID: -6739305841670072152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_31
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 757
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26c2eadf7fa82e420800000000000000
+      internalID: 2657839527819619426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_32
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 781
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45b02536f6ecba270800000000000000
+      internalID: 8262924919144319828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_33
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 767
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fa70df20280d64f0800000000000000
+      internalID: -834001421659505931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_34
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 772
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fab9c5b6cd00286c0800000000000000
+      internalID: -4142747760533398609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_35
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 758
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 735be327dacb6b540800000000000000
+      internalID: 5023409887510443319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_36
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 757
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac426a143912c7970800000000000000
+      internalID: 8753908692046718154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_37
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 761
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2199fb29013f8050800000000000000
+      internalID: 5804912360166101290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_38
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 763
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19cbbc6da2f8d1df0800000000000000
+      internalID: -207852593634100079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_39
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 757
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de46e3d43a089a1c0800000000000000
+      internalID: -4491917714461399827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_40
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 729
+        width: 73
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 921e3194982eefbc0800000000000000
+      internalID: -3747308760661237463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_41
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 9
+        width: 1761
+        height: 755
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd358e43683aa0e20800000000000000
+      internalID: 3317643872320377823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_42
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 757
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1d0cee87a9d03760800000000000000
+      internalID: 7435682298469289247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_43
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 755
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8469cd0dca5288d0800000000000000
+      internalID: -2845612177798634356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_44
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 751
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac61cdd9f8ccb1a20800000000000000
+      internalID: 3034243691164997322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_45
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 741
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 940aeb922932e4d00800000000000000
+      internalID: 958742881349050441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_46
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 757
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef5bf6b9e803c84d0800000000000000
+      internalID: -3131074251878058498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_47
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 755
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e97893d308ace310800000000000000
+      internalID: 1435707115612699104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_48
+      rect:
+        serializedVersion: 2
+        x: 1308
+        y: 690
+        width: 42
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2f3464337f322750800000000000000
+      internalID: 6278650594540666671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_49
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 741
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b596e3cff5426f10800000000000000
+      internalID: 2261446927699056057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_50
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 697
+        width: 25
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c51ec73f5d2fce290800000000000000
+      internalID: -7859640248941354660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_51
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 733
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d845dde6dfeaef30800000000000000
+      internalID: 4605757275331971286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_52
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 743
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abca0286ddd5a5dd0800000000000000
+      internalID: -2496579837907391302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_53
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 725
+        width: 5
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2cfdc35c5211c240800000000000000
+      internalID: 4810146064760699949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_54
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 727
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebc3a07379dbd4250800000000000000
+      internalID: 5930604741477940414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_55
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 727
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e882492a21b745dc0800000000000000
+      internalID: -3651158077923383154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_56
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 735
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba5e389c418718c60800000000000000
+      internalID: 7818662458767435179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_57
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 715
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8408991ee2d8a5760800000000000000
+      internalID: 7447420166303481928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_58
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 709
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0675500bbfcbbb3e0800000000000000
+      internalID: -2036826617279064224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_59
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 711
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a8b6245407ee39b0800000000000000
+      internalID: -5098383722359113561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_60
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 715
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d2759c2542ea4770800000000000000
+      internalID: 8595931625518625493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_61
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 715
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0069115ceba0b8c00800000000000000
+      internalID: 903827964684244480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_62
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 715
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29630b8b0de75ad80800000000000000
+      internalID: -8240040508287601006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_63
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 715
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9e778caf2e8c20b0800000000000000
+      internalID: -5752066288649797986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_64
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 709
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccdba23779507d4e0800000000000000
+      internalID: -1957089365038809652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_65
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 707
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31d60619481547440800000000000000
+      internalID: 4932657121694084371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_66
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 699
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d36cad20caf604fc0800000000000000
+      internalID: -3512684924776036803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_67
+      rect:
+        serializedVersion: 2
+        x: 1256
+        y: 631
+        width: 73
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 244b4bcf9e640f8b0800000000000000
+      internalID: -5120514805539228606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_68
+      rect:
+        serializedVersion: 2
+        x: 1274
+        y: 717
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 428a827aecdc55380800000000000000
+      internalID: -8983047594269169628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_69
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 707
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 556ef3445cc7ae6e0800000000000000
+      internalID: -1807495113740392875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_70
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 706
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 284becfc65cbd66e0800000000000000
+      internalID: -1842609591485025150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_71
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 700
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdb413b1ce62354d0800000000000000
+      internalID: -3147128919091491877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_72
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 698
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0475faee18444c60800000000000000
+      internalID: 7801439752140715022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_73
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 701
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8987232cde37e120800000000000000
+      internalID: 2442990438075304335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_74
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 698
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c0248749ee8234e0800000000000000
+      internalID: -2003381751648083767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_75
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 700
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f1c60eb498ccbb50800000000000000
+      internalID: 6610378894241874422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_76
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 675
+        width: 16
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f872fa15debc52aa0800000000000000
+      internalID: -6186314292985387121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_77
+      rect:
+        serializedVersion: 2
+        x: 1191
+        y: 672
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0108f58c7164a3860800000000000000
+      internalID: 7510392396553617424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_78
+      rect:
+        serializedVersion: 2
+        x: 1353
+        y: 679
+        width: 17
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5842c8762d8cf1710800000000000000
+      internalID: 1666271193156297861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_79
+      rect:
+        serializedVersion: 2
+        x: 1365
+        y: 707
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 190788f4165a97870800000000000000
+      internalID: 8681151594098094225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_80
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 698
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 926a8b3021aa9dba0800000000000000
+      internalID: -6063628428929096151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_81
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 692
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c974726a687eb320800000000000000
+      internalID: 2575628435216169408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_82
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 692
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27dffde7468fcbc40800000000000000
+      internalID: 5529567553013153138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_83
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 656
+        width: 60
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19b104be0e6e57c80800000000000000
+      internalID: -8325494482430583919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_84
+      rect:
+        serializedVersion: 2
+        x: 1379
+        y: 692
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b2e74c1433de70e0800000000000000
+      internalID: -2270144941381918029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_85
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 674
+        width: 5
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e2c9b53a0c6c9940800000000000000
+      internalID: 5304233252242440931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_86
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 580
+        width: 6
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a64412604d0881a70800000000000000
+      internalID: 8797923520192529514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_87
+      rect:
+        serializedVersion: 2
+        x: 1736
+        y: 401
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a14d29259bb12e6d0800000000000000
+      internalID: -2962775122088111078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_88
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 160
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11e7c7f27a36f4870800000000000000
+      internalID: 8669257377418870289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_89
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 168
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fadafcb9447796ae0800000000000000
+      internalID: -1555581059724235345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_90
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 170
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f597d93fd689c0b0800000000000000
+      internalID: -5707882759409134090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_91
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 160
+        width: 46
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e60f13db53c48a90800000000000000
+      internalID: -7312505095791376663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_92
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 179
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dfa0f6743f51ce40800000000000000
+      internalID: 5674921684401958866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_93
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 176
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14d44ba3140848ef0800000000000000
+      internalID: -106819473503924927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_94
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 175
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d5fecf0760d1a150800000000000000
+      internalID: 5882211729388008921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_95
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 162
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f10fea7d28e446520800000000000000
+      internalID: 2694364800945680415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_96
+      rect:
+        serializedVersion: 2
+        x: 1103
+        y: 128
+        width: 67
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b7926858f1d3ce90800000000000000
+      internalID: -7006525730693408843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_97
+      rect:
+        serializedVersion: 2
+        x: 1103
+        y: 160
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c86300ce63333750800000000000000
+      internalID: 6283422455872841928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_98
+      rect:
+        serializedVersion: 2
+        x: 1191
+        y: 168
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf0be6d8433ad8730800000000000000
+      internalID: 4003035089908707579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_99
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 175
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c413d2d928040340800000000000000
+      internalID: 4828993676171744451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_100
+      rect:
+        serializedVersion: 2
+        x: 1274
+        y: 176
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 554eeb767de38abc0800000000000000
+      internalID: -3771695593043336107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_101
+      rect:
+        serializedVersion: 2
+        x: 1409
+        y: 178
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66cb757c5ffd24700800000000000000
+      internalID: 523226753432796262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_102
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 150
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c24884f58df2678b0800000000000000
+      internalID: -5154880117120924628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_103
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 164
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83ef62d1b380108f0800000000000000
+      internalID: -576170227341525448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_104
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 150
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf5b37ae097db5930800000000000000
+      internalID: 4133134100451276283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_105
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 148
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b48410093d4e87860800000000000000
+      internalID: 7528018374455019595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_106
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 162
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 039544533a593b980800000000000000
+      internalID: -8524305141476337360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_107
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 134
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d507697eb52b9e7a0800000000000000
+      internalID: -6347346092004839331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_108
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 143
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e697aa78b51b31430800000000000000
+      internalID: 3752537921205991790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_109
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 110
+        width: 38
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaa68370774c367b0800000000000000
+      internalID: -5232122326573094230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_110
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 84
+        width: 92
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8374e4e009a5ed80800000000000000
+      internalID: -8221979723389701237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_111
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 144
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f78b6427b9a5dce0800000000000000
+      internalID: -1381011106664052743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_112
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 146
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bff5cefb635b7ad0800000000000000
+      internalID: -2703475428004855880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_113
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 144
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a66d29a1cc0ae8d0800000000000000
+      internalID: -2816424591060277592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_114
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 146
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b5144c1d26536ce0800000000000000
+      internalID: -1413191106316462666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_115
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 110
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c99dc16d696a1300800000000000000
+      internalID: 223607050021476808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_116
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 128
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5a23a58b16665e50800000000000000
+      internalID: 6797732955954555485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_117
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 78
+        width: 39
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14d9774b339340f40800000000000000
+      internalID: 5693738723137002817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_118
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 136
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0c1619cf20044e50800000000000000
+      internalID: 6792554343218682890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_119
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 104
+        width: 71
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a0a2be5af26dc930800000000000000
+      internalID: 4165094057857687715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_120
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 98
+        width: 25
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb5c22ecd348066f0800000000000000
+      internalID: -693408941628799556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_121
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 106
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67c1bc0cd111d9be0800000000000000
+      internalID: -1468999083966653322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_122
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 110
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78ef0efb82afc0aa0800000000000000
+      internalID: -6193300334616445305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_123
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 93
+        width: 30
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7441f198e2a7c0070800000000000000
+      internalID: 8073962572256056391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_124
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 110
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6529db0af6bbb8320800000000000000
+      internalID: 2561346901202801238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_125
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 111
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5de58c860cbe16ec0800000000000000
+      internalID: -3575317417531253035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_126
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 112
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68dbcf6f4c05d8b40800000000000000
+      internalID: 5444096331448368518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_127
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 94
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afded4895eff41710800000000000000
+      internalID: 1663235523974393338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_128
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 113
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61e1ab4673483ea60800000000000000
+      internalID: 7702145161181666838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_129
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 114
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1800448bd8258a9d0800000000000000
+      internalID: -2762867602756468607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_130
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 110
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b7b4968ec56358f0800000000000000
+      internalID: -552986391540877390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_131
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 112
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a3df22c663084ae0800000000000000
+      internalID: -1564997130631785565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_132
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 112
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14de17f73e31e4d90800000000000000
+      internalID: -7111724893754757823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_133
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 96
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6782f33785a04a280800000000000000
+      internalID: -9033083577591453578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_134
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 94
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e66d2584389687d0800000000000000
+      internalID: -2916476357335750941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_135
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 101
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 171044696b5436230800000000000000
+      internalID: 3630822375098155377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_136
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 96
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dfa7809342e31840800000000000000
+      internalID: 5193743575103811538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_137
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 98
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd6b2c3a1147a9440800000000000000
+      internalID: 4943391160103253723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_138
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 96
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cedf0e72b6263bce0800000000000000
+      internalID: -1390659647557272084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_139
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 80
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7844c2205f6f67f60800000000000000
+      internalID: 8031878517625734279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_140
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 84
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 186753e5c355afce0800000000000000
+      internalID: -1370689418813933951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_141
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 88
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 753e1db1d0c864f60800000000000000
+      internalID: 8018250174508950359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top-Down Ivory Foam Wake_142
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 82
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 974e5dcb335909580800000000000000
+      internalID: -8822387620574796679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Top-Down Ivory Foam Wake_0: -3000144150893969362
+      Top-Down Ivory Foam Wake_1: 1054706032194900856
+      Top-Down Ivory Foam Wake_10: 8484557491142593226
+      Top-Down Ivory Foam Wake_100: -3771695593043336107
+      Top-Down Ivory Foam Wake_101: 523226753432796262
+      Top-Down Ivory Foam Wake_102: -5154880117120924628
+      Top-Down Ivory Foam Wake_103: -576170227341525448
+      Top-Down Ivory Foam Wake_104: 4133134100451276283
+      Top-Down Ivory Foam Wake_105: 7528018374455019595
+      Top-Down Ivory Foam Wake_106: -8524305141476337360
+      Top-Down Ivory Foam Wake_107: -6347346092004839331
+      Top-Down Ivory Foam Wake_108: 3752537921205991790
+      Top-Down Ivory Foam Wake_109: -5232122326573094230
+      Top-Down Ivory Foam Wake_11: 6363279294199367844
+      Top-Down Ivory Foam Wake_110: -8221979723389701237
+      Top-Down Ivory Foam Wake_111: -1381011106664052743
+      Top-Down Ivory Foam Wake_112: -2703475428004855880
+      Top-Down Ivory Foam Wake_113: -2816424591060277592
+      Top-Down Ivory Foam Wake_114: -1413191106316462666
+      Top-Down Ivory Foam Wake_115: 223607050021476808
+      Top-Down Ivory Foam Wake_116: 6797732955954555485
+      Top-Down Ivory Foam Wake_117: 5693738723137002817
+      Top-Down Ivory Foam Wake_118: 6792554343218682890
+      Top-Down Ivory Foam Wake_119: 4165094057857687715
+      Top-Down Ivory Foam Wake_12: 6954609911049619553
+      Top-Down Ivory Foam Wake_120: -693408941628799556
+      Top-Down Ivory Foam Wake_121: -1468999083966653322
+      Top-Down Ivory Foam Wake_122: -6193300334616445305
+      Top-Down Ivory Foam Wake_123: 8073962572256056391
+      Top-Down Ivory Foam Wake_124: 2561346901202801238
+      Top-Down Ivory Foam Wake_125: -3575317417531253035
+      Top-Down Ivory Foam Wake_126: 5444096331448368518
+      Top-Down Ivory Foam Wake_127: 1663235523974393338
+      Top-Down Ivory Foam Wake_128: 7702145161181666838
+      Top-Down Ivory Foam Wake_129: -2762867602756468607
+      Top-Down Ivory Foam Wake_13: 5198430548268101870
+      Top-Down Ivory Foam Wake_130: -552986391540877390
+      Top-Down Ivory Foam Wake_131: -1564997130631785565
+      Top-Down Ivory Foam Wake_132: -7111724893754757823
+      Top-Down Ivory Foam Wake_133: -9033083577591453578
+      Top-Down Ivory Foam Wake_134: -2916476357335750941
+      Top-Down Ivory Foam Wake_135: 3630822375098155377
+      Top-Down Ivory Foam Wake_136: 5193743575103811538
+      Top-Down Ivory Foam Wake_137: 4943391160103253723
+      Top-Down Ivory Foam Wake_138: -1390659647557272084
+      Top-Down Ivory Foam Wake_139: 8031878517625734279
+      Top-Down Ivory Foam Wake_14: 1660993677874515492
+      Top-Down Ivory Foam Wake_140: -1370689418813933951
+      Top-Down Ivory Foam Wake_141: 8018250174508950359
+      Top-Down Ivory Foam Wake_142: -8822387620574796679
+      Top-Down Ivory Foam Wake_15: -1389508376759897578
+      Top-Down Ivory Foam Wake_16: 6432537622806882820
+      Top-Down Ivory Foam Wake_17: -887954017736685453
+      Top-Down Ivory Foam Wake_18: 955490723029743460
+      Top-Down Ivory Foam Wake_19: 1324057233691088204
+      Top-Down Ivory Foam Wake_2: 2798844121309104311
+      Top-Down Ivory Foam Wake_20: -5220922572864260192
+      Top-Down Ivory Foam Wake_21: 9205382118808987088
+      Top-Down Ivory Foam Wake_22: -4789246027470312405
+      Top-Down Ivory Foam Wake_23: -4366274575610244026
+      Top-Down Ivory Foam Wake_24: 5359084676694483131
+      Top-Down Ivory Foam Wake_25: -5439049292296446392
+      Top-Down Ivory Foam Wake_26: -2177651849946155628
+      Top-Down Ivory Foam Wake_27: 7699658291325097216
+      Top-Down Ivory Foam Wake_28: 5259204760989757585
+      Top-Down Ivory Foam Wake_29: -7351089791787882843
+      Top-Down Ivory Foam Wake_3: -1004536264820288420
+      Top-Down Ivory Foam Wake_30: -6739305841670072152
+      Top-Down Ivory Foam Wake_31: 2657839527819619426
+      Top-Down Ivory Foam Wake_32: 8262924919144319828
+      Top-Down Ivory Foam Wake_33: -834001421659505931
+      Top-Down Ivory Foam Wake_34: -4142747760533398609
+      Top-Down Ivory Foam Wake_35: 5023409887510443319
+      Top-Down Ivory Foam Wake_36: 8753908692046718154
+      Top-Down Ivory Foam Wake_37: 5804912360166101290
+      Top-Down Ivory Foam Wake_38: -207852593634100079
+      Top-Down Ivory Foam Wake_39: -4491917714461399827
+      Top-Down Ivory Foam Wake_4: -446026789708039573
+      Top-Down Ivory Foam Wake_40: -3747308760661237463
+      Top-Down Ivory Foam Wake_41: 3317643872320377823
+      Top-Down Ivory Foam Wake_42: 7435682298469289247
+      Top-Down Ivory Foam Wake_43: -2845612177798634356
+      Top-Down Ivory Foam Wake_44: 3034243691164997322
+      Top-Down Ivory Foam Wake_45: 958742881349050441
+      Top-Down Ivory Foam Wake_46: -3131074251878058498
+      Top-Down Ivory Foam Wake_47: 1435707115612699104
+      Top-Down Ivory Foam Wake_48: 6278650594540666671
+      Top-Down Ivory Foam Wake_49: 2261446927699056057
+      Top-Down Ivory Foam Wake_5: 8691278167458893365
+      Top-Down Ivory Foam Wake_50: -7859640248941354660
+      Top-Down Ivory Foam Wake_51: 4605757275331971286
+      Top-Down Ivory Foam Wake_52: -2496579837907391302
+      Top-Down Ivory Foam Wake_53: 4810146064760699949
+      Top-Down Ivory Foam Wake_54: 5930604741477940414
+      Top-Down Ivory Foam Wake_55: -3651158077923383154
+      Top-Down Ivory Foam Wake_56: 7818662458767435179
+      Top-Down Ivory Foam Wake_57: 7447420166303481928
+      Top-Down Ivory Foam Wake_58: -2036826617279064224
+      Top-Down Ivory Foam Wake_59: -5098383722359113561
+      Top-Down Ivory Foam Wake_6: -2093827982700474866
+      Top-Down Ivory Foam Wake_60: 8595931625518625493
+      Top-Down Ivory Foam Wake_61: 903827964684244480
+      Top-Down Ivory Foam Wake_62: -8240040508287601006
+      Top-Down Ivory Foam Wake_63: -5752066288649797986
+      Top-Down Ivory Foam Wake_64: -1957089365038809652
+      Top-Down Ivory Foam Wake_65: 4932657121694084371
+      Top-Down Ivory Foam Wake_66: -3512684924776036803
+      Top-Down Ivory Foam Wake_67: -5120514805539228606
+      Top-Down Ivory Foam Wake_68: -8983047594269169628
+      Top-Down Ivory Foam Wake_69: -1807495113740392875
+      Top-Down Ivory Foam Wake_7: -1761015401277187815
+      Top-Down Ivory Foam Wake_70: -1842609591485025150
+      Top-Down Ivory Foam Wake_71: -3147128919091491877
+      Top-Down Ivory Foam Wake_72: 7801439752140715022
+      Top-Down Ivory Foam Wake_73: 2442990438075304335
+      Top-Down Ivory Foam Wake_74: -2003381751648083767
+      Top-Down Ivory Foam Wake_75: 6610378894241874422
+      Top-Down Ivory Foam Wake_76: -6186314292985387121
+      Top-Down Ivory Foam Wake_77: 7510392396553617424
+      Top-Down Ivory Foam Wake_78: 1666271193156297861
+      Top-Down Ivory Foam Wake_79: 8681151594098094225
+      Top-Down Ivory Foam Wake_8: -2141074073569159513
+      Top-Down Ivory Foam Wake_80: -6063628428929096151
+      Top-Down Ivory Foam Wake_81: 2575628435216169408
+      Top-Down Ivory Foam Wake_82: 5529567553013153138
+      Top-Down Ivory Foam Wake_83: -8325494482430583919
+      Top-Down Ivory Foam Wake_84: -2270144941381918029
+      Top-Down Ivory Foam Wake_85: 5304233252242440931
+      Top-Down Ivory Foam Wake_86: 8797923520192529514
+      Top-Down Ivory Foam Wake_87: -2962775122088111078
+      Top-Down Ivory Foam Wake_88: 8669257377418870289
+      Top-Down Ivory Foam Wake_89: -1555581059724235345
+      Top-Down Ivory Foam Wake_9: -6322532731374236956
+      Top-Down Ivory Foam Wake_90: -5707882759409134090
+      Top-Down Ivory Foam Wake_91: -7312505095791376663
+      Top-Down Ivory Foam Wake_92: 5674921684401958866
+      Top-Down Ivory Foam Wake_93: -106819473503924927
+      Top-Down Ivory Foam Wake_94: 5882211729388008921
+      Top-Down Ivory Foam Wake_95: 2694364800945680415
+      Top-Down Ivory Foam Wake_96: -7006525730693408843
+      Top-Down Ivory Foam Wake_97: 6283422455872841928
+      Top-Down Ivory Foam Wake_98: 4003035089908707579
+      Top-Down Ivory Foam Wake_99: 4828993676171744451
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
