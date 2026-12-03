@@ -6,6 +6,11 @@ public class Enemymovement : MonoBehaviour
  [SerializeField] private Transform targetBase;
  [SerializeField] private float moveSpeed = 2.0f;
  [SerializeField] private float stoppingDistance = 0.5f;
+ [SerializeField] private float secondsBetweenShots = 2.0f;
+ [SerializeField] private Transform enemyFirePoint;
+ [SerializeField] private Rigidbody2D enemyCannonballPrefab;
+ [SerializeField] private float cannonballSpeed = 5.0f;
+ private float nextShotTime;
 
  private void Update() {
     if (targetBase == null) {
@@ -15,7 +20,17 @@ public class Enemymovement : MonoBehaviour
     Vector2 toBase = targetBase.position - transform.position;
     float distance = toBase.magnitude;
 
-    if (distance <= stoppingDistance) {
+    if (distance <= stoppingDistance + 0.01f) {
+        if (Time.time >= nextShotTime) {
+            Vector2 toBaseFromCannon = targetBase.position - enemyFirePoint.position;
+
+            Rigidbody2D cannonball = Instantiate(enemyCannonballPrefab, enemyFirePoint.position, Quaternion.identity);
+
+            cannonball.linearVelocity = toBaseFromCannon.normalized * cannonballSpeed;
+
+            Destroy(cannonball.gameObject, 3.0f);
+            nextShotTime = Time.time + secondsBetweenShots;
+        }
         return;
     }
 
