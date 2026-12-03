@@ -823,7 +823,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Enemymovement
   targetBase: {fileID: 341245498}
   moveSpeed: 2
-  stoppingDistance: 0.5
+  stoppingDistance: 2.5
 --- !u!1 &929444723
 GameObject:
   m_ObjectHideFlags: 0
