@@ -2211,7 +2211,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
   moveSpeed: 120
-  acceleration: 40
+  acceleration: 75
   turnSpeed: 360
   wakeRenderer: {fileID: 579753408}
 --- !u!114 &1240737015
@@ -2227,7 +2227,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerShooting
   cannonballPrefab: {fileID: 2582642677677749603, guid: ffd2dd6a61d684512987cf9b9ecad2af, type: 3}
-  cannonballSpeed: 50
+  cannonballSpeed: 80
   firePoint: {fileID: 206035104}
 --- !u!50 &1240737016
 Rigidbody2D:
