@@ -5,7 +5,7 @@ public class PlayerShooting : MonoBehaviour
 {
    [SerializeField] private GameObject cannonballPrefab;
 
-   [SerializeField] private float cannonballSpeed = 8.0f;
+   [SerializeField] private float cannonballSpeed = 15.0f;
 
    [SerializeField] private Transform firePoint;
 

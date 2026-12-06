@@ -410,8 +410,8 @@ Transform:
   m_GameObject: {fileID: 341245496}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalPosition: {x: 539, y: 239, z: 0}
+  m_LocalScale: {x: 40.947, y: 40.947, z: 40.947}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -705,7 +705,7 @@ Camera:
   far clip plane: 1000
   field of view: 34
   orthographic: 1
-  orthographic size: 5
+  orthographic size: 252
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
@@ -730,7 +730,7 @@ Transform:
   m_GameObject: {fileID: 519420028}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -10}
+  m_LocalPosition: {x: 547, y: 249, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -978,8 +978,8 @@ Transform:
   m_GameObject: {fileID: 619394800}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalPosition: {x: 533, y: 233, z: 0}
+  m_LocalScale: {x: 0.60225, y: 0.60225, z: 0.60225}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -1311,8 +1311,8 @@ Transform:
   m_GameObject: {fileID: 773647034}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 2, y: 2.5, z: 0}
-  m_LocalScale: {x: 0.2, y: 0.2, z: 0.2}
+  m_LocalPosition: {x: 898, y: 397, z: 0}
+  m_LocalScale: {x: 4.2315392, y: 4.2315392, z: 4.2315392}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1521026079}
@@ -1332,12 +1332,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Enemymovement
   targetBase: {fileID: 341245498}
-  moveSpeed: 2
+  moveSpeed: 25
   stoppingDistance: 3.5
   secondsBetweenShots: 2
   enemyFirePoint: {fileID: 1521026079}
   enemyCannonballPrefab: {fileID: 972670358722836137, guid: a36ce88fb25de4efa9c3669f70a34c71, type: 3}
-  cannonballSpeed: 5
+  cannonballSpeed: 15
 --- !u!61 &773647038
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -2190,8 +2190,8 @@ Transform:
   m_GameObject: {fileID: 1240737011}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: -1.62, z: 0}
-  m_LocalScale: {x: 0.5, y: 0.5, z: 0.5}
+  m_LocalPosition: {x: 414.73, y: 79, z: 0}
+  m_LocalScale: {x: 12.752909, y: 12.752909, z: 12.752909}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 206035104}
@@ -2210,8 +2210,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: afd1f78212fab408ea3332e0bee32c5c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
-  moveSpeed: 5
-  acceleration: 12
+  moveSpeed: 120
+  acceleration: 40
   turnSpeed: 360
   wakeRenderer: {fileID: 579753408}
 --- !u!114 &1240737015
@@ -2227,7 +2227,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerShooting
   cannonballPrefab: {fileID: 2582642677677749603, guid: ffd2dd6a61d684512987cf9b9ecad2af, type: 3}
-  cannonballSpeed: 8
+  cannonballSpeed: 50
   firePoint: {fileID: 206035104}
 --- !u!50 &1240737016
 Rigidbody2D:
@@ -3283,8 +3283,8 @@ Transform:
   m_GameObject: {fileID: 1556883255}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalPosition: {x: -1, y: 4, z: 0}
+  m_LocalScale: {x: 7, y: 5, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 678718347}
@@ -3886,8 +3886,8 @@ Transform:
   m_GameObject: {fileID: 2119243667}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 2.3671, y: -1.8519, z: 0}
-  m_LocalScale: {x: 20, y: 20, z: 5}
+  m_LocalPosition: {x: 509, y: 228, z: 0}
+  m_LocalScale: {x: 256.7, y: 256.7, z: 64.175}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
