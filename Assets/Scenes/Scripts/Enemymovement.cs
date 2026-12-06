@@ -1,5 +1,6 @@
 using UnityEngine;
 
+[RequireComponent(typeof(Rigidbody2D))]
 public class Enemymovement : MonoBehaviour
 {
  
@@ -10,18 +11,37 @@ public class Enemymovement : MonoBehaviour
  [SerializeField] private Transform enemyFirePoint;
  [SerializeField] private Rigidbody2D enemyCannonballPrefab;
  [SerializeField] private float cannonballSpeed = 5.0f;
+
+ private Rigidbody2D body;
  private float nextShotTime;
+
+ private void Awake() {
+
+    body = GetComponent<Rigidbody2D>();
+
+ }
+
 
  private void Update() {
     if (targetBase == null) {
+        body.linearVelocity = Vector2.zero;
+        body.angularVelocity = 0.0f;
         return;
     }
 
-    Vector2 toBase = targetBase.position - transform.position;
+    Vector2 toBase = (Vector2)targetBase.position - body.position;
     float distance = toBase.magnitude;
 
-    if (distance <= stoppingDistance + 0.01f) {
-        if (Time.time >= nextShotTime) {
+    if (toBase.sqrMagnitude > 0.0001f) {
+        float angle = Mathf.Atan2(toBase.y,toBase.x) * Mathf.Rad2Deg;
+        body.MoveRotation(angle);
+    }
+
+    if (distance <= stoppingDistance + 0.01f) 
+    {
+        body.linearVelocity = Vector2.zero;
+
+        if (Time.time >= nextShotTime && enemyFirePoint != null && enemyCannonballPrefab != null) {
             Vector2 toBaseFromCannon = targetBase.position - enemyFirePoint.position;
 
             Rigidbody2D cannonball = Instantiate(enemyCannonballPrefab, enemyFirePoint.position, Quaternion.identity);
@@ -29,16 +49,12 @@ public class Enemymovement : MonoBehaviour
             cannonball.linearVelocity = toBaseFromCannon.normalized * cannonballSpeed;
 
             Destroy(cannonball.gameObject, 3.0f);
+
             nextShotTime = Time.time + secondsBetweenShots;
         }
         return;
     }
-
-    float angle = Mathf.Atan2(toBase.y,toBase.x) * Mathf.Rad2Deg;
-    transform.rotation = Quaternion.Euler(0.0f,0.0f,angle);
-
-    Vector2 direction = toBase/distance;
-    float step = Mathf.Min(moveSpeed * Time.deltaTime, distance - stoppingDistance);
-    transform.position += new Vector3(direction.x,direction.y,0.0f)  * step;
+        float speed = Mathf.Min(moveSpeed,(distance - stoppingDistance) / Time.fixedDeltaTime);
+        body.linearVelocity = (toBase / distance) * speed; 
  }
 }
