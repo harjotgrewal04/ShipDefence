@@ -22,7 +22,7 @@ public class Enemymovement : MonoBehaviour
  }
 
 
- private void Update() {
+ private void FixedUpdate() {
     if (targetBase == null) {
         body.linearVelocity = Vector2.zero;
         body.angularVelocity = 0.0f;
@@ -56,5 +56,11 @@ public class Enemymovement : MonoBehaviour
     }
         float speed = Mathf.Min(moveSpeed,(distance - stoppingDistance) / Time.fixedDeltaTime);
         body.linearVelocity = (toBase / distance) * speed; 
+ }
+
+ public void SetTarget(Transform newTarget){
+    
+    targetBase = newTarget;
+    
  }
 }

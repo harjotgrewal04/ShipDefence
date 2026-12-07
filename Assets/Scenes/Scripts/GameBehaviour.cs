@@ -1,8 +1,11 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using System.Collections.Generic;
 
 public class GameBehaviour : MonoBehaviour
 {
+
+
 
     public BaseStats baseStats;
     public GameObject gameOverPanel;
@@ -12,8 +15,16 @@ public class GameBehaviour : MonoBehaviour
     private bool isGameOver = false;
     private bool isPaused;
 
-    private float waveTimer;
-    private float timeBetweenWaves = 30f;
+    [SerializeField] private Enemymovement enemyPrefab;
+    [SerializeField] private Transform[] spawnPoints;
+    [SerializeField] private float secondsBetweenSpawns = 2.0f;
+    [SerializeField] private float secondsBetweenWaves = 5.0f;
+
+    private readonly List<Enemymovement> activeEnemies = new List<Enemymovement>();
+    private int enemiesLeftToSpawn;
+    private float nextSpawnTime;
+    private float nextWaveTime;
+    private bool waveActive;
     public int currentWave = 0;
 
     public int money = 500;
@@ -36,14 +47,11 @@ public class GameBehaviour : MonoBehaviour
             gameOverPanel.SetActive(true);
             Time.timeScale = 0f;
         }
-
-        waveTimer -= Time.deltaTime;
-
-        if (waveTimer <= 0f)
-        {
-            StartNewWave();
-            waveTimer = timeBetweenWaves;
+        if (isGameOver || isPaused){
+            return;
         }
+
+        UpdateWaves();
 
     }
 
@@ -67,10 +75,45 @@ public class GameBehaviour : MonoBehaviour
         Time.timeScale = 1f;
     }
 
-    void StartNewWave()
-    {
-        currentWave++;
-        money += 500;
+    private void StartNewWave() {
 
+        currentWave++;
+        enemiesLeftToSpawn = 3 + (currentWave - 1) * 2;
+        nextSpawnTime = Time.time;
+        waveActive = true;
     }
-}
+
+    private void UpdateWaves() {
+
+        if (!waveActive) {
+            if(Time.time >= nextWaveTime){
+                StartNewWave();
+
+            }
+                return;
+
+        }
+            activeEnemies.RemoveAll(enemy => enemy == null);
+
+            if (enemiesLeftToSpawn > 0 && Time.time >= nextSpawnTime) {
+                int randomIndex = Random.Range(0,spawnPoints.Length);
+                Transform spawnPoint = spawnPoints[randomIndex];
+
+                Enemymovement enemy = Instantiate(enemyPrefab,spawnPoint.position,spawnPoint.rotation);
+
+                enemy.SetTarget(baseStats.transform);
+                activeEnemies.Add(enemy);
+
+                enemiesLeftToSpawn--;
+                nextSpawnTime = Time.time + secondsBetweenSpawns;
+            }
+
+
+            if (enemiesLeftToSpawn == 0 && activeEnemies.Count == 0) {
+                money += 500;
+                waveActive = false;
+                nextWaveTime = Time.time + secondsBetweenWaves;
+            }
+        }
+    }
+
