@@ -1,10 +1,13 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class GameBehaviour : MonoBehaviour
 {
 
     public BaseStats baseStats;
     public GameObject gameOverPanel;
+
+    
 
     private bool isGameOver = false;
     private bool isPaused;
@@ -42,6 +45,12 @@ public class GameBehaviour : MonoBehaviour
             waveTimer = timeBetweenWaves;
         }
 
+    }
+
+    public void RestartGame()
+    {
+        Time.timeScale = 1f;
+        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
     }
 
     public void PauseGame()

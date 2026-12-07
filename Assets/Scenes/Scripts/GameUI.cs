@@ -1,5 +1,6 @@
-using UnityEngine;
 using TMPro;
+using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class GameUI : MonoBehaviour
 {
@@ -10,7 +11,10 @@ public class GameUI : MonoBehaviour
     public GameBehaviour gameBehaviour;
     public TMP_Text waveNumberText;
 
+    public TMP_Text finalWaveText;
     public TMP_Text moneyValueText;
+
+    public GameObject pausePanel;
 
     void Update()
     {
@@ -32,6 +36,11 @@ public class GameUI : MonoBehaviour
         baseHealthText.text = "Base HP: " + baseStats.currentBaseHealth + "/" + baseStats.baseHealth;
         waveNumberText.text = "Wave " + gameBehaviour.currentWave;
         moneyValueText.text = "$ " + gameBehaviour.money;
+
+        if (baseStats.currentBaseHealth <= 0)
+        {
+            finalWaveText.text = "Final Wave:    " + gameBehaviour.currentWave;
+        }
     }
 
     public void OpenShop()
@@ -41,5 +50,18 @@ public class GameUI : MonoBehaviour
     public void CloseShop()
     {
         shopPanel.SetActive(false);
+    }
+
+    public void OpenPauseMenu()
+    {
+        pausePanel.SetActive(true);
+    }
+    public void ClosePauseMenu()
+    {
+        pausePanel.SetActive(false);
+    }
+    public void ReturnToMainMenu()
+    {
+        SceneManager.LoadScene("MainMenu");
     }
 }
