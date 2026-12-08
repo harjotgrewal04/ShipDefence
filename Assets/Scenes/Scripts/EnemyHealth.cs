@@ -43,4 +43,10 @@ public class EnemyHealth : MonoBehaviour
         fill.localPosition = new Vector3((fraction - 1.0f) * 0.5f, 0.0f,0.0f);
 
     }
+
+    public void SetWaveStrength(int wave){
+
+        maxHealth += Mathf.Max(0,wave - 1);
+        currentHealth = maxHealth;
+    }
 }

@@ -9,24 +9,23 @@ public class GameBehaviour : MonoBehaviour
 
     public BaseStats baseStats;
     public GameObject gameOverPanel;
-
     
-
     private bool isGameOver = false;
     private bool isPaused;
 
     [SerializeField] private Enemymovement enemyPrefab;
     [SerializeField] private Transform[] spawnPoints;
     [SerializeField] private float secondsBetweenSpawns = 2.0f;
-    [SerializeField] private float secondsBetweenWaves = 5.0f;
+    [SerializeField] private GameObject upgradePanel;
+    public bool CanUpgrade => !isGameOver && !waveActive && isPaused;
 
     private readonly List<Enemymovement> activeEnemies = new List<Enemymovement>();
     private int enemiesLeftToSpawn;
     private float nextSpawnTime;
-    private float nextWaveTime;
+
+
     private bool waveActive;
     public int currentWave = 0;
-
     public int money = 500;
 
     void Start()
@@ -37,21 +36,33 @@ public class GameBehaviour : MonoBehaviour
         {
             gameOverPanel.SetActive(false);
         }
+
+        upgradePanel.SetActive(false);
+
+        currentWave = 0;
+        StartNewWave();
     }
  
     void Update()
     {
-        if (!isGameOver && baseStats.currentBaseHealth <= 0f)
-        {
-            isGameOver = true;
-            gameOverPanel.SetActive(true);
-            Time.timeScale = 0f;
-        }
-        if (isGameOver || isPaused){
+        if (isGameOver) {
             return;
         }
 
-        UpdateWaves();
+        if (baseStats.currentBaseHealth <=0.0f) {
+            isGameOver = true;
+
+            if (gameOverPanel != null) {
+                gameOverPanel.SetActive(true);
+            }
+
+            Time.timeScale = 0.0f;
+            return;
+        }
+
+        if (!isPaused && waveActive) {
+            UpdateWaves();
+        }
 
     }
 
@@ -70,7 +81,7 @@ public class GameBehaviour : MonoBehaviour
     }
     public void UnPauseGame()
     {
-        if (isGameOver ||  !isPaused) return;
+        if (isGameOver ||  !isPaused || CanUpgrade) return;
         isPaused = false;
         Time.timeScale = 1f;
     }
@@ -85,14 +96,6 @@ public class GameBehaviour : MonoBehaviour
 
     private void UpdateWaves() {
 
-        if (!waveActive) {
-            if(Time.time >= nextWaveTime){
-                StartNewWave();
-
-            }
-                return;
-
-        }
             activeEnemies.RemoveAll(enemy => enemy == null);
 
             if (enemiesLeftToSpawn > 0 && Time.time >= nextSpawnTime) {
@@ -102,6 +105,7 @@ public class GameBehaviour : MonoBehaviour
                 Enemymovement enemy = Instantiate(enemyPrefab,spawnPoint.position,spawnPoint.rotation);
 
                 enemy.SetTarget(baseStats.transform);
+                enemy.GetComponent<EnemyHealth>().SetWaveStrength(currentWave);
                 activeEnemies.Add(enemy);
 
                 enemiesLeftToSpawn--;
@@ -112,8 +116,19 @@ public class GameBehaviour : MonoBehaviour
             if (enemiesLeftToSpawn == 0 && activeEnemies.Count == 0) {
                 money += 500;
                 waveActive = false;
-                nextWaveTime = Time.time + secondsBetweenWaves;
+                PauseGame();
+                upgradePanel.SetActive(true);
             }
+        }
+
+        public void StartNextWave() {
+            if (!CanUpgrade) {
+                return;
+            }
+
+            upgradePanel.SetActive(false);
+            StartNewWave();
+            UnPauseGame();
         }
     }
 

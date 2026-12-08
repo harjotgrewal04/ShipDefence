@@ -969,7 +969,7 @@ MonoBehaviour:
   - {fileID: 1091549647}
   - {fileID: 1724761969}
   secondsBetweenSpawns: 2
-  secondsBetweenWaves: 5
+  upgradePanel: {fileID: 129811974}
   currentWave: 0
   money: 500
 --- !u!4 &552906866
@@ -1409,7 +1409,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 929444728}
         m_TargetAssemblyTypeName: GameUI, Assembly-CSharp
-        m_MethodName: CloseShop
+        m_MethodName: 
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -1422,6 +1422,18 @@ MonoBehaviour:
       - m_Target: {fileID: 552906865}
         m_TargetAssemblyTypeName: GameBehaviour, Assembly-CSharp
         m_MethodName: UnPauseGame
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 552906865}
+        m_TargetAssemblyTypeName: GameBehaviour, Assembly-CSharp
+        m_MethodName: StartNextWave
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
