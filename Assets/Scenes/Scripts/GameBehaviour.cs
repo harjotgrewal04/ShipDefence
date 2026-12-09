@@ -17,6 +17,7 @@ public class GameBehaviour : MonoBehaviour
     [SerializeField] private Transform[] spawnPoints;
     [SerializeField] private float secondsBetweenSpawns = 2.0f;
     [SerializeField] private GameObject upgradePanel;
+    [SerializeField] private EnemyMovementReport movementReport;
     public bool CanUpgrade => !isGameOver && !waveActive && isPaused;
 
     private readonly List<Enemymovement> activeEnemies = new List<Enemymovement>();
@@ -89,6 +90,7 @@ public class GameBehaviour : MonoBehaviour
     private void StartNewWave() {
 
         currentWave++;
+        movementReport.BeginWave();
         enemiesLeftToSpawn = 3 + (currentWave - 1) * 2;
         nextSpawnTime = Time.time;
         waveActive = true;
@@ -107,6 +109,7 @@ public class GameBehaviour : MonoBehaviour
                 enemy.SetTarget(baseStats.transform);
                 enemy.GetComponent<EnemyHealth>().SetWaveStrength(currentWave);
                 activeEnemies.Add(enemy);
+                movementReport.RegisterEnemy(enemy.transform);
 
                 enemiesLeftToSpawn--;
                 nextSpawnTime = Time.time + secondsBetweenSpawns;
@@ -115,6 +118,7 @@ public class GameBehaviour : MonoBehaviour
 
             if (enemiesLeftToSpawn == 0 && activeEnemies.Count == 0) {
                 money += 500;
+                movementReport.FinishWave(currentWave);
                 waveActive = false;
                 PauseGame();
                 upgradePanel.SetActive(true);
@@ -128,6 +132,16 @@ public class GameBehaviour : MonoBehaviour
 
             upgradePanel.SetActive(false);
             StartNewWave();
+            UnPauseGame();
+        }
+
+        public void CloseShop() {
+            if(CanUpgrade) {
+                StartNextWave();
+                return;
+            }
+
+            upgradePanel.SetActive(false);
             UnPauseGame();
         }
     }

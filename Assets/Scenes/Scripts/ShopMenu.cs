@@ -4,6 +4,7 @@ public class ShopMenu : MonoBehaviour
 {
     public GameBehaviour game;
     public BaseStats baseStats;
+    [SerializeField] private PlayerShooting playerShooting;
 
     
     
@@ -23,5 +24,14 @@ public class ShopMenu : MonoBehaviour
             baseStats.RestoreHealth();
             game.money -= 1500;
         }
+    }
+    public void UpgradeCannon()
+    {
+        if (game.money< 500){
+            return;
+        }
+
+        playerShooting.UpgradeCannonDamage();
+        game.money -= 500;
     }
 }

@@ -1,8 +1,9 @@
 using UnityEngine;
 
-public class NewMonoBehaviourScript : MonoBehaviour
+public class PlayerCannonballHit : MonoBehaviour
 {
     private bool hasHitEnemy;
+    public int Damage {get;set;} = 1;
 
     private void OnTriggerEnter2D(Collider2D other) {
 
@@ -11,7 +12,7 @@ public class NewMonoBehaviourScript : MonoBehaviour
         }
 
         hasHitEnemy = true;
-        enemy.TakeDamage(1);
+        enemy.TakeDamage(Damage);
         Destroy(gameObject);
 
     }
